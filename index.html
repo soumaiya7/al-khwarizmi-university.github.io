@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Khwarizmi University | Education and Innovation</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <header>
+        <a href="#home" class="logo hover-target">Al-Khwarizmi University</a>
+        <nav class="nav-links">
+            <a href="#home" class="hover-target">Home</a>
+            <a href="#about" class="hover-target">About Us</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-toggle hover-target">
+                    Discover
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="nav-dropdown-menu">
+                    <a href="#programs" class="hover-target">Programs</a>
+                    <a href="#activities" class="hover-target">Activities</a>
+                    <a href="#facilities" class="hover-target">Facilities</a>
+                    <a href="#events" class="hover-target">Events</a>
+                </div>
+            </div>
+            <a href="#admissions" class="hover-target">Admissions</a>
+            <a href="#contact" class="hover-target">Contact Us</a>
+            <a href="ar/index.html" class="language-switch hover-target" aria-label="Switch to Arabic" title="العربية">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+                </svg>
+            </a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div id="canvas-container"></div>
+        <div class="hero-content">
+            <h1 class="text-reveal"><span>Advancing</span> <span>Knowledge</span><br><span>For Tomorrow</span></h1>
+            <p class="text-reveal" style="transition-delay: 0.2s;"><span>Academic excellence, research, and innovation.</span></p>
+        </div>
+    </section>
+
+    <section id="about" class="about bg-light">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="gsap-fade-up">Knowledge With <br> Purpose and Impact.</h2>
+                <p class="gsap-fade-up">Al-Khwarizmi University is committed to advancing scholarship, inquiry, and professional excellence through an education that connects rigorous academics with real-world challenges.</p>
+                <p class="gsap-fade-up">Our learning community combines modern technology, interdisciplinary research, and a strong culture of integrity to prepare graduates for leadership and service.</p>
+            </div>
+            <div class="about-img">
+                <div class="img-mask gsap-img-reveal">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=2070&auto=format&fit=crop" alt="University campus and students" class="parallax-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs bg-dark">
+        <h2 class="section-title gsap-fade-up">Academic Programs</h2>
+        <div class="cards-container">
+            <div class="program-card">
+                <div class="card-content">
+                    <h3>Arts & Humanities</h3>
+                    <p>Develop critical thinking, cultural understanding, and effective communication through literature, history, philosophy, and the creative arts.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=2070&auto=format&fit=crop" alt="Arts"></div>
+            </div>
+            <div class="program-card">
+                <div class="card-content">
+                    <h3>STEM Innovation</h3>
+                    <p>Explore science, technology, engineering, and mathematics through advanced laboratories, applied research, and collaborative innovation.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop" alt="STEM"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">Student Activities</h2>
+        <div class="quick-grid">
+            <div class="grid-item gsap-fade-up">
+                <h3>Athletics & Sports</h3>
+                <p>Building character, teamwork, and resilience through our championship-winning sports programs.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.1s;">
+                <h3>Clubs & Societies</h3>
+                <p>From Debate Club to Robotics, we offer diverse extracurriculars for students to explore their passions.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.2s;">
+                <h3>Community Service</h3>
+                <p>Instilling a sense of social responsibility through localized volunteer and community outreach programs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities" class="bg-light">
+        <h2 class="section-title gsap-fade-up">World-Class Facilities</h2>
+        <div class="cards-container">
+            <div class="program-card light-card">
+                <div class="card-content">
+                    <h3>Digital Learning Spaces</h3>
+                    <p>Modern lecture rooms equipped with smart boards, digital resources, accessible seating, and flexible spaces for collaboration.</p>
+                </div>
+                <div class="card-img"><img src="https://images.squarespace-cdn.com/content/v1/564ccefce4b063506887c9ea/1680154702158-LN4KS0HADIPYYBP1DY19/3.png" alt="Digital learning classroom"></div>
+            </div>
+            <div class="program-card light-card">
+                <div class="card-content">
+                    <h3>Science Laboratories</h3>
+                    <p>Fully equipped physics, chemistry, and biology labs allowing safe, hands-on experimentation.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop" alt="Labs"></div>
+            </div>
+            <div class="program-card light-card">
+                <div class="card-content">
+                    <h3>Central Library</h3>
+                    <p>A research-focused library offering academic collections, digital databases, study areas, and specialist research support.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2000&auto=format&fit=crop" alt="Library"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section bg-dark">
+        <h2 class="section-title gsap-fade-up">Campus Life Gallery</h2>
+        <div class="gallery-wrapper">
+            <div class="gallery-item"><img src="https://images.squarespace-cdn.com/content/v1/564ccefce4b063506887c9ea/1680154702158-LN4KS0HADIPYYBP1DY19/3.png" alt="Digital Learning Spaces"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=2000&auto=format&fit=crop" alt="University students on campus"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2000&auto=format&fit=crop" alt="Gallery"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=2000&auto=format&fit=crop" alt="Gallery"></div>
+        </div>
+    </section>
+
+    <section id="events" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">News & Events Calendar</h2>
+        <div class="event-list">
+            <div class="event-item gsap-fade-up">
+                <div class="event-date"><span>15</span> NOV</div>
+                <div class="event-details">
+                    <h3>Fall Semester Examinations Begin</h3>
+                    <p style="color: #aaa;">Students should consult the academic portal for faculty-specific schedules and examination instructions.</p>
+                </div>
+            </div>
+            <div class="event-item gsap-fade-up">
+                <div class="event-date"><span>22</span> NOV</div>
+                <div class="event-details">
+                    <h3>Annual Science & Tech Fair</h3>
+                    <p style="color: #aaa;">Join us in the Main Hall to explore innovative student projects in robotics, biology, and software.</p>
+                </div>
+            </div>
+            <div class="event-item gsap-fade-up">
+                <div class="event-date"><span>10</span> DEC</div>
+                <div class="event-details">
+                    <h3>Winter Break Commences</h3>
+                    <p style="color: #aaa;">The university will observe the winter break and resume academic activities in early January.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="bg-light">
+        <h2 class="section-title gsap-fade-up">Student & Alumni Testimonials</h2>
+        <div class="testimonial-container gsap-fade-up">
+            <div class="testimonial-item">
+                <p>"Al-Khwarizmi University provides a supportive academic environment that encourages inquiry, collaboration, and professional growth."</p>
+            </div>
+            <div class="testimonial-author">
+                — Faculty of Engineering Student
+            </div>
+        </div>
+        <div class="testimonial-container gsap-fade-up" style="margin-top: 4rem;">
+            <div class="testimonial-item">
+                <p>"The university's combination of research opportunities and dedicated faculty has helped me turn academic interests into practical skills."</p>
+            </div>
+            <div class="testimonial-author">
+                — Faculty of Science Graduate
+            </div>
+        </div>
+    </section>
+
+    <section id="admissions" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">Admissions</h2>
+        <div class="quick-grid" style="margin-bottom: 4rem;">
+            <div class="grid-item gsap-fade-up">
+                <h3>1. Requirements</h3>
+                <p>Applicants must meet the university entry requirements for their selected program and submit an academic assessment where required.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.1s;">
+                <h3>2. Documentation</h3>
+                <p>Required documents include academic transcripts, a valid identity record, certificates, a medical record, and recent photographs.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.2s;">
+                <h3>3. Enrollment</h3>
+                <p>Submit your inquiry below, attend an interview, and upon acceptance, finalize your registration.</p>
+            </div>
+        </div>
+
+        <div class="form-container gsap-fade-up">
+            <h3 style="color: var(--text-dark); margin-bottom: 2rem; font-size: 2rem; font-family: var(--font-serif); text-align: center;">Apply Now</h3>
+            <form id="admissions-form">
+                <div class="form-group">
+                    <label for="parentName">Applicant or Guardian Name</label>
+                    <input type="text" id="parentName" class="form-control" required placeholder="Enter full name">
+                </div>
+                <div class="form-group">
+                    <label for="studentAge">Academic Level</label>
+                    <input type="text" id="studentAge" class="form-control" required placeholder="e.g. Undergraduate, Master's">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" required placeholder="Enter email address">
+                </div>
+                <button type="submit" class="submit-btn hover-target">Submit Inquiry</button>
+                <div id="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <section id="faq" class="bg-light">
+        <h2 class="section-title gsap-fade-up">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item gsap-fade-up">
+                <button class="faq-question">What are the university office hours? <span class="faq-icon">+</span></button>
+                <div class="faq-answer">
+                    Administrative offices are open from 8:00 AM to 4:00 PM, Monday through Friday. Teaching and evening programs may operate on separate schedules.
+                </div>
+            </div>
+            <div class="faq-item gsap-fade-up">
+                <button class="faq-question">Are university transportation services provided? <span class="faq-icon">+</span></button>
+                <div class="faq-answer">
+                    Transportation options may be available on selected routes. Contact the admissions office for current schedules and service coverage.
+                </div>
+            </div>
+            <div class="faq-item gsap-fade-up">
+                <button class="faq-question">What is the student-to-faculty ratio? <span class="faq-icon">+</span></button>
+                <div class="faq-answer">
+                    Class sizes vary by program and level, with a focus on accessible faculty, active participation, and academic support.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">Contact Us</h2>
+        <div class="contact-grid">
+            <div class="contact-info gsap-fade-up">
+                <p><strong>Address:</strong> Tripoli, Libya</p>
+                <p><strong>Phone:</strong>  021 123 4567</p>
+                <p><strong>Email:</strong> admissions@alkhwarizmi.edu.ly</p>
+                <p><strong>Office Hours:</strong> Monday - Friday, 8:00 AM - 4:00 PM</p>
+
+                <!-- Add a map here -->
+                <div style="margin-top: 2rem;">
+                    <p style="color: #aaa; font-size: 0.9rem;">
+
+                    </p>
+                </div>
+            </div>
+            <div class="contact-form gsap-fade-up">
+                <div class="form-container" style="margin: 0; background: #1C1F26; color: white;">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(255,255,255,0.1);" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(255,255,255,0.1);" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(255,255,255,0.1);" required placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn hover-target" style="background: var(--accent); color: var(--bg-dark);">Send Message</button>
+                        <div id="contact-message" style="margin-top: 1rem; text-align: center;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2 class="gsap-fade-up">Ready to Begin <br> Your Journey?</h2>
+        <a href="#admissions" class="magnetic-btn hover-target">Apply Now</a>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#home" class="footer-logo" style="color: white; text-decoration: none;">Al-Khwarizmi University.</a>
+                <p style="margin-top: 1rem; color: rgba(255,255,255,0.6);">Knowledge, Innovation, and Leadership.</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#admissions" class="hover-target">Admissions</a></li>
+                    <li><a href="#events" class="hover-target">Academic Calendar</a></li>
+                    <li><a href="#contact" class="hover-target">Student Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#contact" class="hover-target">Contact Us</a></li>
+                    <li><a href="#about" class="hover-target">Careers</a></li>
+                    <li><a href="#contact" class="hover-target">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align: center; color: rgba(255,255,255,0.4); font-size: 0.9rem;">Al-Madrasa Education. All Rights Reserved 2026 &copy;. | <a href="https://nanoweb.ly" target="_blank" rel="noopener noreferrer" style="color: inherit;">NanoWeb</a></p>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <script src="main.js" defer></script>
+</body>
+</html>
