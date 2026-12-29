@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعة الخوارزمي | التعليم والابتكار</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Marhey:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <header>
+        <a href="#home" class="logo hover-target">جامعة الخوارزمي</a>
+        <nav class="nav-links">
+            <a href="#home" class="hover-target">الرئيسية</a>
+            <a href="#about" class="hover-target">عن الجامعة</a>
+            <div class="nav-dropdown">
+                <button type="button" class="nav-dropdown-toggle hover-target">
+                    اكتشف الجامعة
+                    <span class="dropdown-arrow">⌄</span>
+                </button>
+                <div class="nav-dropdown-menu">
+                    <a href="#programs" class="hover-target">البرامج</a>
+                    <a href="#activities" class="hover-target">الأنشطة</a>
+                    <a href="#facilities" class="hover-target">المرافق</a>
+                    <a href="#events" class="hover-target">الفعاليات</a>
+                </div>
+            </div>
+            <a href="#admissions" class="hover-target">القبول والتسجيل</a>
+            <a href="#contact" class="hover-target">تواصل معنا</a>
+            <a href="../Al-Khwarizmi University.html" class="language-switch hover-target" aria-label="Switch to English" title="English">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+                </svg>
+            </a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div id="canvas-container"></div>
+        <div class="hero-content">
+            <h1 class="text-reveal"><span>نرتقي</span> <span>بالعلم</span><br><span>نحو الغد</span></h1>
+            <p class="text-reveal" style="transition-delay: 0.2s;"><span>التميز الأكاديمي والبحث والابتكار.</span></p>
+        </div>
+    </section>
+
+    <section id="about" class="about bg-light">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="gsap-fade-up">المعرفة هدفها <br> التغيير والأثر.</h2>
+                <p class="gsap-fade-up">تلتزم جامعة الخوارزمي بتطوير البحث العلمي والاستقصاء والتميز المهني من خلال تعليم يربط بين الدقة الأكاديمية وتحديات الحياة الواقعية.</p>
+                <p class="gsap-fade-up">تجمع مجتمعنا التعليمي بين التكنولوجيا الحديثة والبحث متعدد التخصصات وثقافة النزاهة لإعداد الخريجين للقيادة وخدمة المجتمع.</p>
+            </div>
+            <div class="about-img">
+                <div class="img-mask gsap-img-reveal">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=2070&auto=format&fit=crop" alt="حرم الجامعة والطلاب" class="parallax-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs bg-dark">
+        <h2 class="section-title gsap-fade-up">البرامج الأكاديمية</h2>
+        <div class="cards-container">
+            <div class="program-card">
+                <div class="card-content">
+                    <h3>الآداب والعلوم الإنسانية</h3>
+                    <p>تنمية التفكير النقدي والفهم الثقافي والتواصل الفعال من خلال الأدب والتاريخ والفلسفة والفنون الإبداعية.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?q=80&w=2070&auto=format&fit=crop" alt="Arts"></div>
+            </div>
+            <div class="program-card">
+                <div class="card-content">
+                    <h3>الابتكار في العلوم والتقنية والهندسة والرياضيات</h3>
+                    <p>استكشف العلوم والتقنية والهندسة والرياضيات من خلال المختبرات المتقدمة والبحث التطبيقي والابتكار التعاوني.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop" alt="STEM"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">أنشطة الطلاب</h2>
+        <div class="quick-grid">
+            <div class="grid-item gsap-fade-up">
+                <h3>الرياضة واللياقة البدنية</h3>
+                <p>بناء الشخصية والعمل بروح الفريق والمرونة من خلال برامجنا الرياضية المتنوعة.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.1s;">
+                <h3>الأندية والجمعيات</h3>
+                <p>من نادي المناظرة إلى الروبوتات، نوفر أنشطة متنوعة تتيح للطلاب استكشاف اهتماماتهم.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.2s;">
+                <h3>خدمة المجتمع</h3>
+                <p>غرس روح المسؤولية الاجتماعية من خلال برامج التطوع والمبادرات المجتمعية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities" class="bg-light">
+        <h2 class="section-title gsap-fade-up">مرافق عالمية المستوى</h2>
+        <div class="cards-container">
+            <div class="program-card light-card">
+                <div class="card-content">
+                    <h3>مساحات التعلم الرقمي</h3>
+                    <p>قاعات حديثة مزودة بألواح ذكية ومصادر رقمية وتجهيزات مريحة ومساحات مرنة للتعاون.</p>
+                </div>
+                <div class="card-img"><img src="https://images.squarespace-cdn.com/content/v1/564ccefce4b063506887c9ea/1680154702158-LN4KS0HADIPYYBP1DY19/3.png" alt="Digital learning classroom"></div>
+            </div>
+            <div class="program-card light-card">
+                <div class="card-content">
+                    <h3>المختبرات العلمية</h3>
+                    <p>مختبرات الفيزياء والكيمياء والأحياء مجهزة بالكامل وتمكن الطلاب من إجراء تجارب عملية وآمنة.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop" alt="Labs"></div>
+            </div>
+            <div class="program-card light-card">
+                <div class="card-content">
+                    <h3>المكتبة المركزية</h3>
+                    <p>مكتبة موجهة للبحث تضم مجموعات أكاديمية وقواعد بيانات رقمية وأماكن دراسة ودعم متخصص للباحثين.</p>
+                </div>
+                <div class="card-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2000&auto=format&fit=crop" alt="Library"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section bg-dark">
+        <h2 class="section-title gsap-fade-up">معرض الحياة الجامعية</h2>
+        <div class="gallery-wrapper">
+            <div class="gallery-item"><img src="https://images.squarespace-cdn.com/content/v1/564ccefce4b063506887c9ea/1680154702158-LN4KS0HADIPYYBP1DY19/3.png" alt="Digital Learning Spaces"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=2000&auto=format&fit=crop" alt="University students on campus"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2000&auto=format&fit=crop" alt="Gallery"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=2000&auto=format&fit=crop" alt="Gallery"></div>
+        </div>
+    </section>
+
+    <section id="events" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">الأخبار والفعاليات</h2>
+        <div class="event-list">
+            <div class="event-item gsap-fade-up">
+                <div class="event-date"><span>15</span> NOV</div>
+                <div class="event-details">
+                    <h3>بدء امتحانات الفصل الخريفي</h3>
+                    <p style="color: #aaa;">يرجى الاطلاع على البوابة الأكاديمية لمعرفة جداول الامتحانات وتعليمات كل كلية.</p>
+                </div>
+            </div>
+            <div class="event-item gsap-fade-up">
+                <div class="event-date"><span>22</span> NOV</div>
+                <div class="event-details">
+                    <h3>المعرض السنوي للعلوم والتقنية</h3>
+                    <p style="color: #aaa;">نرحب بحضوركم في القاعة الرئيسية لاستعراض مشاريع الطلاب المبتكرة في الروبوتات والأحياء وبرمجيات الحاسوب.</p>
+                </div>
+            </div>
+            <div class="event-item gsap-fade-up">
+                <div class="event-date"><span>10</span> DEC</div>
+                <div class="event-details">
+                    <h3>بدء عطلة الشتاء</h3>
+                    <p style="color: #aaa;">ستبدأ عطلة الشتاء في الجامعة، وستستأنف الأنشطة الأكاديمية في أوائل شهر يناير.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="bg-light">
+        <h2 class="section-title gsap-fade-up">آراء الطلاب والخريجين</h2>
+        <div class="testimonial-container gsap-fade-up">
+            <div class="testimonial-item">
+                <p>"توفر جامعة الخوارزمي بيئة أكاديمية داعمة تشجع على الاستقصاء والتعاون والنمو المهني."</p>
+            </div>
+            <div class="testimonial-author">
+                — طالب في كلية الهندسة
+            </div>
+        </div>
+        <div class="testimonial-container gsap-fade-up" style="margin-top: 4rem;">
+            <div class="testimonial-item">
+                <p>"ساعدني الجمع بين فرص البحث وأعضاء الهيئة التدريسية المتميزين على تحويل اهتماماتي الأكاديمية إلى مهارات عملية."</p>
+            </div>
+            <div class="testimonial-author">
+                — خريج كلية العلوم
+            </div>
+        </div>
+    </section>
+
+    <section id="admissions" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">القبول والتسجيل</h2>
+        <div class="quick-grid" style="margin-bottom: 4rem;">
+            <div class="grid-item gsap-fade-up">
+                <h3>١. المتطلبات</h3>
+                <p>يجب على المتقدم استيفاء شروط القبول للبرنامج المختار وتقديم تقييم أكاديمي عند الطلب.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.1s;">
+                <h3>٢. المستندات</h3>
+                <p>تشمل المستندات المطلوبة كشوف الدرجات الأكاديمية وإثبات الهوية والشهادات والسجل الصحي والصور الحديثة.</p>
+            </div>
+            <div class="grid-item gsap-fade-up" style="transition-delay: 0.2s;">
+                <h3>٣. التسجيل</h3>
+                <p>أرسل استفسارك أدناه، واحضر المقابلة، وبعد القبول أكمل إجراءات التسجيل.</p>
+            </div>
+        </div>
+
+        <div class="form-container gsap-fade-up">
+            <h3 style="color: var(--text-dark); margin-bottom: 2rem; font-size: 2rem; font-family: var(--font-serif); text-align: center;">قدّم الآن</h3>
+            <form id="admissions-form">
+                <div class="form-group">
+                    <label for="parentName">اسم المتقدم أو ولي الأمر</label>
+                    <input type="text" id="parentName" class="form-control" required placeholder="أدخل الاسم الكامل">
+                </div>
+                <div class="form-group">
+                    <label for="studentAge">المستوى الأكاديمي</label>
+                    <input type="text" id="studentAge" class="form-control" required placeholder="مثال: بكالوريوس، ماجستير">
+                </div>
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" class="form-control" required placeholder="أدخل البريد الإلكتروني">
+                </div>
+                <button type="submit" class="submit-btn hover-target">إرسال الاستفسار</button>
+                <div id="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <section id="faq" class="bg-light">
+        <h2 class="section-title gsap-fade-up">الأسئلة الشائعة</h2>
+        <div class="faq-container">
+            <div class="faq-item gsap-fade-up">
+                <button class="faq-question">ما هي ساعات عمل الجامعة؟ <span class="faq-icon">+</span></button>
+                <div class="faq-answer">
+                    تعمل المكاتب الإدارية من الساعة ٨ صباحًا حتى ٤ مساءً، من الأحد إلى الخميس. وقد تتبع البرامج المسائية جداول منفصلة.
+                </div>
+            </div>
+            <div class="faq-item gsap-fade-up">
+                <button class="faq-question">هل توفر الجامعة خدمات النقل؟ <span class="faq-icon">+</span></button>
+                <div class="faq-answer">
+                    قد تتوفر خيارات النقل على بعض المسارات. تواصل مع مكتب القبول لمعرفة الجداول ومناطق الخدمة الحالية.
+                </div>
+            </div>
+            <div class="faq-item gsap-fade-up">
+                <button class="faq-question">ما هي نسبة الطلاب إلى أعضاء هيئة التدريس؟ <span class="faq-icon">+</span></button>
+                <div class="faq-answer">
+                    تختلف أحجام الفصول بحسب البرنامج والمستوى، مع التركيز على سهولة التواصل مع أعضاء هيئة التدريس والمشاركة النشطة والدعم الأكاديمي.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-dark">
+        <h2 class="section-title gsap-fade-up">تواصل معنا</h2>
+        <div class="contact-grid">
+            <div class="contact-info gsap-fade-up">
+                <p><strong>العنوان:</strong> طرابلس، ليبيا</p>
+                <p><strong>الهاتف:</strong> <span dir="ltr">+218 021 123 4567</span></p>
+                <p><strong>البريد الإلكتروني:</strong> admissions@alkhwarizmi.edu.ly</p>
+                <p><strong>ساعات العمل:</strong> الأحد - الخميس، ٨:٠٠ ص - ٤:٠٠ م</p>
+
+                <!-- add map here -->
+                 
+                <div style="margin-top: 2rem;">
+                    <p style="color: #aaa; font-size: 0.9rem;"></p>
+                </div>
+            </div>
+            <div class="contact-form gsap-fade-up">
+                <div class="form-container" style="margin: 0; background: #1C1F26; color: white;">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(255,255,255,0.1);" required placeholder="اسمك">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(255,255,255,0.1);" required placeholder="بريدك الإلكتروني">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" style="background: rgba(255,255,255,0.05); color: white; border-color: rgba(255,255,255,0.1);" required placeholder="رسالتك"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn hover-target" style="background: var(--accent); color: var(--bg-dark);">إرسال الرسالة</button>
+                        <div id="contact-message" style="margin-top: 1rem; text-align: center;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2 class="gsap-fade-up">هل أنت مستعد لبدء <br> رحلتك؟</h2>
+        <a href="#admissions" class="magnetic-btn hover-target">قدّم الآن</a>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#home" class="footer-logo" style="color: white; text-decoration: none;">جامعة الخوارزمي.</a>
+                <p style="margin-top: 1rem; color: rgba(255,255,255,0.6);">المعرفة والابتكار والقيادة.</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#admissions" class="hover-target">القبول والتسجيل</a></li>
+                    <li><a href="#events" class="hover-target">التقويم الأكاديمي</a></li>
+                    <li><a href="#contact" class="hover-target">خدمات الطلاب</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#contact" class="hover-target">تواصل معنا</a></li>
+                    <li><a href="#about" class="hover-target">الوظائف</a></li>
+                    <li><a href="#contact" class="hover-target">سياسة الخصوصية</a></li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align: center; color: rgba(255,255,255,0.4); font-size: 0.9rem;">&copy; 2026 Al-Madrasa Education. All Rights Reserved. | <a href="https://nanoweb.ly" target="_blank" rel="noopener noreferrer" style="color: inherit;">NanoWeb</a></p>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <script src="../main.js" defer></script>
+</body>
+</html>
