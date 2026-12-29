@@ -105,9 +105,10 @@
         initThreeJS();
 
         // --- 4. GSAP Scroll Animations ---
-        window.addEventListener("load", () => {
-            gsap.to(".text-reveal span", { y: 0, opacity: 1, duration: 1.2, stagger: 0.15, ease: "power4.out", delay: 0.2 });
-        });
+        gsap.fromTo(".text-reveal span",
+            { y: "100%", opacity: 0 },
+            { y: 0, opacity: 1, duration: 1.2, stagger: 0.15, ease: "power4.out", delay: 0.2 }
+        );
 
         gsap.utils.toArray('.gsap-fade-up').forEach(element => {
             gsap.fromTo(element, 

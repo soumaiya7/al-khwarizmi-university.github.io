@@ -61,7 +61,7 @@
         /* --- Typography --- */
         h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; }
         .text-reveal { clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); }
-        .text-reveal span { display: inline-block; transform: translateY(100%); opacity: 0; }
+        .text-reveal span { display: inline-block; }
         .section-title { font-size: 3.5rem; margin-bottom: 3rem; text-align: center; }
 
         /* --- Navigation --- */
